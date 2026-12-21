@@ -50,7 +50,7 @@ public class BattleManager : MonoBehaviour
 
     private void Start()
     {
-        SelectMagicCaster();
+        SelectBarbarian();
         UpdateUI();
     }
 
